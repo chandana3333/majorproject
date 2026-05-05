@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="48" fill="url(#bg)"/>
+  <circle cx="120" cy="110" r="80" fill="#93c5fd" opacity="0.4"/>
+  <circle cx="690" cy="510" r="110" fill="#99f6e4" opacity="0.45"/>
+  <path d="M250 290c0-100 70-170 150-170s150 70 150 170" fill="none" stroke="#0f172a" stroke-width="36" stroke-linecap="round"/>
+  <rect x="220" y="280" width="80" height="160" rx="34" fill="#1e293b"/>
+  <rect x="500" y="280" width="80" height="160" rx="34" fill="#1e293b"/>
+  <rect x="240" y="320" width="40" height="80" rx="18" fill="#64748b"/>
+  <rect x="520" y="320" width="40" height="80" rx="18" fill="#64748b"/>
+  <text x="82" y="540" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Audio Price Tracker</text>
+</svg>

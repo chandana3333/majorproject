@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe4e6"/>
+      <stop offset="100%" stop-color="#f5d0fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="48" fill="url(#bg)"/>
+  <circle cx="690" cy="90" r="80" fill="#f9a8d4" opacity="0.35"/>
+  <circle cx="120" cy="500" r="100" fill="#fbcfe8" opacity="0.45"/>
+  <rect x="325" y="240" width="150" height="200" rx="24" fill="#334155"/>
+  <rect x="345" y="170" width="110" height="120" rx="20" fill="#e11d48"/>
+  <polygon points="345,170 400,90 455,170" fill="#fb7185"/>
+  <rect x="310" y="430" width="180" height="40" rx="16" fill="#0f172a"/>
+  <text x="80" y="540" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#4c0519">Beauty Deal Match</text>
+</svg>

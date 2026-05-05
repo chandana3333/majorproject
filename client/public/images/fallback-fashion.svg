@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" fill="url(#bg)"/>
+  <path d="M295 175l80-55h50l80 55-45 70v170H340V245z" fill="#2563eb"/>
+  <rect x="330" y="250" width="140" height="170" rx="20" fill="#1d4ed8"/>
+  <text x="230" y="548" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#1e3a8a">Fashion Product</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="48" fill="url(#bg)"/>
+  <circle cx="120" cy="100" r="70" fill="#86efac" opacity="0.55"/>
+  <circle cx="690" cy="480" r="110" fill="#7dd3fc" opacity="0.45"/>
+  <rect x="275" y="70" width="250" height="460" rx="40" fill="url(#phone)"/>
+  <rect x="292" y="95" width="216" height="410" rx="28" fill="#0f172a"/>
+  <rect x="315" y="125" width="170" height="170" rx="24" fill="#1d4ed8"/>
+  <rect x="315" y="320" width="170" height="18" rx="9" fill="#cbd5e1"/>
+  <rect x="315" y="355" width="140" height="18" rx="9" fill="#94a3b8"/>
+  <rect x="315" y="390" width="160" height="18" rx="9" fill="#94a3b8"/>
+  <circle cx="345" cy="105" r="6" fill="#475569"/>
+  <text x="60" y="540" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#0f172a">iPhone Deal Finder</text>
+</svg>

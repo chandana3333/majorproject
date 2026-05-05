@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" fill="url(#bg)"/>
+  <rect x="280" y="160" width="240" height="270" rx="28" fill="#f8fafc" stroke="#94a3b8" stroke-width="10"/>
+  <circle cx="400" cy="255" r="70" fill="#0ea5e9" opacity="0.3"/>
+  <rect x="325" y="350" width="150" height="18" rx="9" fill="#334155"/>
+  <rect x="340" y="382" width="120" height="18" rx="9" fill="#64748b"/>
+  <text x="208" y="548" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#334155">Home Essential</text>
+</svg>
